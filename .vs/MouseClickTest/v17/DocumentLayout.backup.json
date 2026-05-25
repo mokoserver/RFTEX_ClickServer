@@ -1,0 +1,181 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\GitHub\\MOKO\\MOKO_ClickServer\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{ABC98787-8B53-44A9-B44A-A3AF12DE2D48}|ClickServer\\ClickServer.csproj|D:\\GitHub\\MOKO\\MOKO_ClickServer\\clickserver\\srvserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABC98787-8B53-44A9-B44A-A3AF12DE2D48}|ClickServer\\ClickServer.csproj|solutionrelative:clickserver\\srvserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4928EB4E-F49E-4FF0-954D-14722CEA904C}|MouseClickNetLib\\MouseClickNetLib.csproj|d:\\github\\moko\\moko_clickserver\\mouseclicknetlib\\mouseclicknet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4928EB4E-F49E-4FF0-954D-14722CEA904C}|MouseClickNetLib\\MouseClickNetLib.csproj|solutionrelative:mouseclicknetlib\\mouseclicknet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|ClickServer||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABC98787-8B53-44A9-B44A-A3AF12DE2D48}|ClickServer\\ClickServer.csproj|D:\\GitHub\\MOKO\\MOKO_ClickServer\\clickserver\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{ABC98787-8B53-44A9-B44A-A3AF12DE2D48}|ClickServer\\ClickServer.csproj|solutionrelative:clickserver\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABC98787-8B53-44A9-B44A-A3AF12DE2D48}|ClickServer\\ClickServer.csproj|D:\\GitHub\\MOKO\\MOKO_ClickServer\\clickserver\\mousevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABC98787-8B53-44A9-B44A-A3AF12DE2D48}|ClickServer\\ClickServer.csproj|solutionrelative:clickserver\\mousevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABC98787-8B53-44A9-B44A-A3AF12DE2D48}|ClickServer\\ClickServer.csproj|D:\\GitHub\\MOKO\\MOKO_ClickServer\\clickserver\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABC98787-8B53-44A9-B44A-A3AF12DE2D48}|ClickServer\\ClickServer.csproj|solutionrelative:clickserver\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABC98787-8B53-44A9-B44A-A3AF12DE2D48}|ClickServer\\ClickServer.csproj|D:\\GitHub\\MOKO\\MOKO_ClickServer\\clickserver\\commandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABC98787-8B53-44A9-B44A-A3AF12DE2D48}|ClickServer\\ClickServer.csproj|solutionrelative:clickserver\\commandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABC98787-8B53-44A9-B44A-A3AF12DE2D48}|ClickServer\\ClickServer.csproj|D:\\GitHub\\MOKO\\MOKO_ClickServer\\clickserver\\properties\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABC98787-8B53-44A9-B44A-A3AF12DE2D48}|ClickServer\\ClickServer.csproj|solutionrelative:clickserver\\properties\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|MouseClickNetLib||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABC98787-8B53-44A9-B44A-A3AF12DE2D48}|ClickServer\\ClickServer.csproj|D:\\GitHub\\MOKO\\MOKO_ClickServer\\clickserver\\t.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABC98787-8B53-44A9-B44A-A3AF12DE2D48}|ClickServer\\ClickServer.csproj|solutionrelative:clickserver\\t.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SrvServer.cs",
+              "DocumentMoniker": "D:\\GitHub\\MOKO\\MOKO_ClickServer\\ClickServer\\SrvServer.cs",
+              "RelativeDocumentMoniker": "ClickServer\\SrvServer.cs",
+              "ToolTip": "D:\\GitHub\\MOKO\\MOKO_ClickServer\\ClickServer\\SrvServer.cs",
+              "RelativeToolTip": "ClickServer\\SrvServer.cs",
+              "ViewState": "AgIAAAAAAAAAMjMzMzMCwAgAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2022-01-21T09:13:13.383Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ClickServer",
+              "DocumentMoniker": "D:\\GitHub\\MOKO\\MOKO_ClickServer\\ClickServer\\ClickServer.csproj",
+              "RelativeDocumentMoniker": "ClickServer\\ClickServer.csproj",
+              "ToolTip": "D:\\GitHub\\MOKO\\MOKO_ClickServer\\ClickServer\\ClickServer.csproj",
+              "RelativeToolTip": "ClickServer\\ClickServer.csproj",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAADrSURBVDhPxZKxasJQFIY/QxwySvbiUxQJjn2E2EFnhzsGn8E5bgl0cDJ2yAsEdzsIeQGdnbyTUkhouJ0KuTdwSxHqtxz4zzn/\u002BYcDj6YHIIRQUkqzZ8X3fZIk6bkAUkriODZnrERRBIBjNv6KZlA3NauPFZP3CbN8xu60AyB4C7TaRjNIDynX6kr2mrEJN4yH486yaaIZFMcC8SzoO30APNdjP98DdOoPmkH1VeE6blvqXLYmGD2NWJdrGtWglOJW3zqXrQkWwYLL54VwGzLNp5TnEizLAFregTdg\u002BbJsS79y9x/c/cqm/v98A70bWutZdOEYAAAAAElFTkSuQmCC",
+              "WhenOpened": "2024-10-16T17:43:47.246Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MouseClickNet.cs",
+              "DocumentMoniker": "D:\\GitHub\\MOKO\\MOKO_ClickServer\\MouseClickNetLib\\MouseClickNet.cs",
+              "RelativeDocumentMoniker": "MouseClickNetLib\\MouseClickNet.cs",
+              "ToolTip": "D:\\GitHub\\MOKO\\MOKO_ClickServer\\MouseClickNetLib\\MouseClickNet.cs",
+              "RelativeToolTip": "MouseClickNetLib\\MouseClickNet.cs",
+              "ViewState": "AgIAAG4AAAAAK2ZmZmb0v4MAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2022-09-01T12:21:26.444Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MouseVM.cs",
+              "DocumentMoniker": "D:\\GitHub\\MOKO\\MOKO_ClickServer\\ClickServer\\MouseVM.cs",
+              "RelativeDocumentMoniker": "ClickServer\\MouseVM.cs",
+              "ToolTip": "D:\\GitHub\\MOKO\\MOKO_ClickServer\\ClickServer\\MouseVM.cs",
+              "RelativeToolTip": "ClickServer\\MouseVM.cs",
+              "ViewState": "AQIAAFsAAAAAAAAAAAAswGkAAAAAAAAA",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAEASURBVDhP7Y8xSwJxGMZ/5/GPkAM/QTiccI5xUG65ieAUgv4dXMTBLxFEtTm4CC1RRPUtHFvERW7I5RqyIZBuEG5S5G0o/4hER7u/6YHn4XmfF3YYxm9jad43xbvyxL1wpXHXkLUXzSPJXeZkWwNYAME0kPpjncJBgdZxi8x\u002Bhslsgj7SVjSPxO/567xB2YrwLLQAaD\u002B1pXJdkTiOTfMmfy1IAYzeR5S8Eo7jfDf\u002BgxTAYrVA2Wrbg5\u002BLfs9nuVqSPc8avbmC2m1NqjfVX\u002BeT8IIFMHwdin7QlPNl9KFG2YrgI6Bz0kl8yQQGLwPpP/cJP0PSe2mKbpHuaTexYAd8AREpdKtYXY\u002BXAAAAAElFTkSuQmCC",
+              "WhenOpened": "2022-08-30T13:30:52.643Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "D:\\GitHub\\MOKO\\MOKO_ClickServer\\ClickServer\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "ClickServer\\MainWindow.xaml",
+              "ToolTip": "D:\\GitHub\\MOKO\\MOKO_ClickServer\\ClickServer\\MainWindow.xaml",
+              "RelativeToolTip": "ClickServer\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2022-01-21T10:14:09.413Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CommandHandler.cs",
+              "DocumentMoniker": "D:\\GitHub\\MOKO\\MOKO_ClickServer\\ClickServer\\CommandHandler.cs",
+              "RelativeDocumentMoniker": "ClickServer\\CommandHandler.cs",
+              "ToolTip": "D:\\GitHub\\MOKO\\MOKO_ClickServer\\ClickServer\\CommandHandler.cs",
+              "RelativeToolTip": "ClickServer\\CommandHandler.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABUAAAAVAAAA",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAJXSURBVDhP3dK9TxNhHMDx3/P02mu50p5IaSNoCLS\u002BkEuJEN4aNTB0IDiYIBJMNyZXRTBxcBNnnUBHEgaHTgy1CaVOphJICBhaG\u002Bi1R6XHlfZK27v22nucjIn\u002BBfrZv9sX4J9nAACIkAg1NzPHWketrXVvnXHedzL9j/rpwECgtrW1hcZmxi6Jt0VL4GlAW3m90nZ669TsGHBofJTXMSEE40M8LCtysIZre0wrs2ejbHssYj/mvLn2Y\u002BnYo2hK0KSbgnyGH85X85/VhhoUKGEYXgGmQgchNlPILG0L20Muq8voG/Ed0hTdqGpVyXPZY6lr9WebyU0uU8hAUkouAoZuoSQ4iU4eu8G9T4XjYapcL1\u002BjEAWTNye/GpDhBQFSklRJ6WnpyREga0NXh\u002B7FxTgYsXFtmpu\u002Bm5WzZxe1i0\u002Bd0FmlwkdhcLW4YPDK4JGqqfN\u002Bzh9HCOkAAIQQnJWyot1i10wGE\u002BqwdojtTLtOG2kNI1yMQlTHAABNvQmAoJEsJfO/YgAAWZbZcqP8fn1nvTchJXoiyciHhY0FNiEm3E1oPu\u002Bz9bGUz\u002BkDFamQKqbMhWqBC\u002B2HzgEAxKKo7BZ2\u002BS5j15L/un9JqkjIgAwr8yPzi6tfVuWUnHrnKDlK1MTARCN3lkvH0rE7TdJ8mzpPaTRFQ0WrJHZ\u002B7DwZHxuPpS/Si6yZhaneKZ7r4HjWzGpqTU1HX0YbiBCCN/Y3Rk8KJ28i3yM3hJIAdosdutu6D2zENrs8u3z2e5u/YYSQznBMjG1jH4AO3mK16FVUxasS9aHpmyn/Z/Af\u002BgnU5B69svpg\u002BgAAAABJRU5ErkJggg==",
+              "WhenOpened": "2022-01-21T10:13:57.776Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "D:\\GitHub\\MOKO\\MOKO_ClickServer\\ClickServer\\Properties\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "ClickServer\\Properties\\AssemblyInfo.cs",
+              "ToolTip": "D:\\GitHub\\MOKO\\MOKO_ClickServer\\ClickServer\\Properties\\AssemblyInfo.cs",
+              "RelativeToolTip": "ClickServer\\Properties\\AssemblyInfo.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAgAAAA",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAJXSURBVDhP3dK9TxNhHMDx3/P02mu50p5IaSNoCLS\u002BkEuJEN4aNTB0IDiYIBJMNyZXRTBxcBNnnUBHEgaHTgy1CaVOphJICBhaG\u002Bi1R6XHlfZK27v22nucjIn\u002BBfrZv9sX4J9nAACIkAg1NzPHWketrXVvnXHedzL9j/rpwECgtrW1hcZmxi6Jt0VL4GlAW3m90nZ669TsGHBofJTXMSEE40M8LCtysIZre0wrs2ejbHssYj/mvLn2Y\u002BnYo2hK0KSbgnyGH85X85/VhhoUKGEYXgGmQgchNlPILG0L20Muq8voG/Ed0hTdqGpVyXPZY6lr9WebyU0uU8hAUkouAoZuoSQ4iU4eu8G9T4XjYapcL1\u002BjEAWTNye/GpDhBQFSklRJ6WnpyREga0NXh\u002B7FxTgYsXFtmpu\u002Bm5WzZxe1i0\u002Bd0FmlwkdhcLW4YPDK4JGqqfN\u002Bzh9HCOkAAIQQnJWyot1i10wGE\u002BqwdojtTLtOG2kNI1yMQlTHAABNvQmAoJEsJfO/YgAAWZbZcqP8fn1nvTchJXoiyciHhY0FNiEm3E1oPu\u002Bz9bGUz\u002BkDFamQKqbMhWqBC\u002B2HzgEAxKKo7BZ2\u002BS5j15L/un9JqkjIgAwr8yPzi6tfVuWUnHrnKDlK1MTARCN3lkvH0rE7TdJ8mzpPaTRFQ0WrJHZ\u002B7DwZHxuPpS/Si6yZhaneKZ7r4HjWzGpqTU1HX0YbiBCCN/Y3Rk8KJ28i3yM3hJIAdosdutu6D2zENrs8u3z2e5u/YYSQznBMjG1jH4AO3mK16FVUxasS9aHpmyn/Z/Af\u002BgnU5B69svpg\u002BgAAAABJRU5ErkJggg==",
+              "WhenOpened": "2022-01-21T10:13:39.775Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MouseClickNetLib",
+              "DocumentMoniker": "D:\\GitHub\\MOKO\\MOKO_ClickServer\\MouseClickNetLib\\MouseClickNetLib.csproj",
+              "RelativeDocumentMoniker": "MouseClickNetLib\\MouseClickNetLib.csproj",
+              "ToolTip": "D:\\GitHub\\MOKO\\MOKO_ClickServer\\MouseClickNetLib\\MouseClickNetLib.csproj",
+              "RelativeToolTip": "MouseClickNetLib\\MouseClickNetLib.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2022-01-21T09:13:28.085Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "D:\\GitHub\\MOKO\\MOKO_ClickServer\\ClickServer\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "ClickServer\\MainWindow.xaml.cs",
+              "ToolTip": "D:\\GitHub\\MOKO\\MOKO_ClickServer\\ClickServer\\MainWindow.xaml.cs",
+              "RelativeToolTip": "ClickServer\\MainWindow.xaml.cs",
+              "ViewState": "AQIAAFMAAAAAAAAAAAAvwGEAAAAAAAAA",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAHtSURBVDhP7ZO9ixNRFMXPm52XTD6JZjdkkllJshpkWNbFwiK4wlSLgiFgq4iVrZ3bhYCFf4BiL2thZRyIECysnMbGYg0aO3FmnjFEyZpJcF5eLMwMwrII1v7gNvdcDudyuQRL7j072FbkSLeYiUpUIteyP9ctwyA80I\u002BD4GZ3GwCunstWL5RSj16\u002B\u002B542qulX\u002BonDBy\u002BePPzkeR4AoFAooNFocADvDcMIjWXMyR0AeN0fn/z2g8c/ME/eWKMXz68tTpXL5annefB9HwAwHA7HqqruWZb1tlarTX8nuN7NAcDdK8XN0mrs6WPry\u002BrtS3nsnI5hPjuEEAKMMZimidlsJur1\u002BsdkMnnL9/03hmFwCfu7A\u002BzvDvJpOuJ8LvYur2OnmkScAolEAqlUCvF4HIvFAqPRSDJN84zruvcBnAUAKdilRB1sKANsFWTEVgSEEIEESilyuRxUVYWiKJJlWel2uy0DwEowlM9m8l/dzze2NvWELIdtAEAkEoGmadB1HZVKBf1\u002Bn9m2/bzX67EwgeM4cBwHnB\u002B9XJCgWCxCVVVQSkMtNPhX/hv8YUApBSEEjDHYtn1sMcbAOQ8vIQcGiqJMJUk66HQ6WUJI0D6CEAKTyaSvKMryF5Y0m03Zdd2M53l/XSsajXJN08atVov/An2EwKjyg7dMAAAAAElFTkSuQmCC",
+              "WhenOpened": "2022-08-29T18:13:26.842Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "T.cs",
+              "DocumentMoniker": "D:\\GitHub\\MOKO\\MOKO_ClickServer\\ClickServer\\T.cs",
+              "RelativeDocumentMoniker": "ClickServer\\T.cs",
+              "ToolTip": "D:\\GitHub\\MOKO\\MOKO_ClickServer\\ClickServer\\T.cs",
+              "RelativeToolTip": "ClickServer\\T.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAQAAAAoAAAA",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAJXSURBVDhP3dK9TxNhHMDx3/P02mu50p5IaSNoCLS\u002BkEuJEN4aNTB0IDiYIBJMNyZXRTBxcBNnnUBHEgaHTgy1CaVOphJICBhaG\u002Bi1R6XHlfZK27v22nucjIn\u002BBfrZv9sX4J9nAACIkAg1NzPHWketrXVvnXHedzL9j/rpwECgtrW1hcZmxi6Jt0VL4GlAW3m90nZ669TsGHBofJTXMSEE40M8LCtysIZre0wrs2ejbHssYj/mvLn2Y\u002BnYo2hK0KSbgnyGH85X85/VhhoUKGEYXgGmQgchNlPILG0L20Muq8voG/Ed0hTdqGpVyXPZY6lr9WebyU0uU8hAUkouAoZuoSQ4iU4eu8G9T4XjYapcL1\u002BjEAWTNye/GpDhBQFSklRJ6WnpyREga0NXh\u002B7FxTgYsXFtmpu\u002Bm5WzZxe1i0\u002Bd0FmlwkdhcLW4YPDK4JGqqfN\u002Bzh9HCOkAAIQQnJWyot1i10wGE\u002BqwdojtTLtOG2kNI1yMQlTHAABNvQmAoJEsJfO/YgAAWZbZcqP8fn1nvTchJXoiyciHhY0FNiEm3E1oPu\u002Bz9bGUz\u002BkDFamQKqbMhWqBC\u002B2HzgEAxKKo7BZ2\u002BS5j15L/un9JqkjIgAwr8yPzi6tfVuWUnHrnKDlK1MTARCN3lkvH0rE7TdJ8mzpPaTRFQ0WrJHZ\u002B7DwZHxuPpS/Si6yZhaneKZ7r4HjWzGpqTU1HX0YbiBCCN/Y3Rk8KJ28i3yM3hJIAdosdutu6D2zENrs8u3z2e5u/YYSQznBMjG1jH4AO3mK16FVUxasS9aHpmyn/Z/Af\u002BgnU5B69svpg\u002BgAAAABJRU5ErkJggg==",
+              "WhenOpened": "2022-08-30T12:44:29.45Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

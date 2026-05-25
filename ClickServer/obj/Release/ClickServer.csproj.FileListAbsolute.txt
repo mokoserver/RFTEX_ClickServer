@@ -1,0 +1,25 @@
+D:\GitHub\MOKO\MOKO_ClickServer\ClickServer\bin\Release\MouseClickNetLib.dll
+D:\GitHub\MOKO\MOKO_ClickServer\ClickServer\bin\Release\Newtonsoft.Json.dll
+D:\GitHub\MOKO\MOKO_ClickServer\ClickServer\bin\Release\MouseClickNetLib.pdb
+D:\GitHub\MOKO\MOKO_ClickServer\ClickServer\bin\Release\Newtonsoft.Json.xml
+D:\GitHub\MOKO\MOKO_ClickServer\ClickServer\obj\Release\MainWindow.g.cs
+D:\GitHub\MOKO\MOKO_ClickServer\ClickServer\obj\Release\App.g.cs
+D:\GitHub\MOKO\MOKO_ClickServer\ClickServer\obj\Release\GeneratedInternalTypeHelper.g.cs
+D:\GitHub\MOKO\MOKO_ClickServer\ClickServer\obj\Release\MainWindow.baml
+D:\GitHub\MOKO\MOKO_ClickServer\ClickServer\obj\Release\MOKO.ClickServer.Properties.Resources.resources
+D:\GitHub\MOKO\MOKO_ClickServer\ClickServer\obj\Release\ClickServer.csproj.GenerateResource.cache
+D:\GitHub\MOKO\MOKO_ClickServer\ClickServer\obj\Release\ClickServer.csproj.CoreCompileInputs.cache
+D:\GitHub\MOKO\MOKO_ClickServer\ClickServer\bin\Release\MOKO Clicker.exe.config
+D:\GitHub\MOKO\MOKO_ClickServer\ClickServer\bin\Release\MOKO Clicker.exe.manifest
+D:\GitHub\MOKO\MOKO_ClickServer\ClickServer\bin\Release\MOKO Clicker.application
+D:\GitHub\MOKO\MOKO_ClickServer\ClickServer\bin\Release\MOKO Clicker.exe
+D:\GitHub\MOKO\MOKO_ClickServer\ClickServer\bin\Release\MOKO Clicker.pdb
+D:\GitHub\MOKO\MOKO_ClickServer\ClickServer\obj\Release\ClickServer.csproj.AssemblyReference.cache
+D:\GitHub\MOKO\MOKO_ClickServer\ClickServer\obj\Release\MOKO Clicker_MarkupCompile.cache
+D:\GitHub\MOKO\MOKO_ClickServer\ClickServer\obj\Release\MOKO Clicker_MarkupCompile.lref
+D:\GitHub\MOKO\MOKO_ClickServer\ClickServer\obj\Release\MOKO Clicker.g.resources
+D:\GitHub\MOKO\MOKO_ClickServer\ClickServer\obj\Release\MOKO Clicker.exe.manifest
+D:\GitHub\MOKO\MOKO_ClickServer\ClickServer\obj\Release\MOKO Clicker.application
+D:\GitHub\MOKO\MOKO_ClickServer\ClickServer\obj\Release\ClickSer.29B9E6E9.Up2Date
+D:\GitHub\MOKO\MOKO_ClickServer\ClickServer\obj\Release\MOKO Clicker.exe
+D:\GitHub\MOKO\MOKO_ClickServer\ClickServer\obj\Release\MOKO Clicker.pdb

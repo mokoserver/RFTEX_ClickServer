@@ -1,0 +1,157 @@
+﻿<Window x:Class="MOKO.ClickServer.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:MOKO.ClickServer"
+        mc:Ignorable="d" WindowStartupLocation="CenterScreen"
+        Title="MOKO Clicker" 
+        Icon='Resources/MOKO CLICK APP.ico'
+        Height="300" Width="500">
+    <Window.Resources>
+        <Style TargetType="Button">
+            <Setter Property="Background" Value="SkyBlue"></Setter>
+            <Setter Property="Focusable" Value="False"></Setter>
+        </Style>
+        <Style TargetType="TextBox">
+            <Setter Property="FontSize" Value="18"></Setter>
+        </Style>
+        
+    </Window.Resources>
+    <Window.DataContext>
+        <local:MouseVM/>
+    </Window.DataContext>
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition></ColumnDefinition>
+            <ColumnDefinition></ColumnDefinition>
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"></RowDefinition>
+            <RowDefinition></RowDefinition>
+            <RowDefinition></RowDefinition>
+            <RowDefinition></RowDefinition>
+            <RowDefinition></RowDefinition>
+            <RowDefinition></RowDefinition>
+            <RowDefinition></RowDefinition>
+            <RowDefinition></RowDefinition>
+        </Grid.RowDefinitions>
+        
+        <TextBlock Text="Coordinate X:" Grid.Column="0" Grid.Row="0" Margin="3"></TextBlock>
+        <TextBlock Text="Coordinate Y:" Grid.Column="1" Grid.Row="0" Margin="3"></TextBlock>
+
+        <TextBox Grid.Column="0" Grid.Row="1" Text="{Binding X}" Margin="3">
+            <TextBox.ToolTip>
+                <ToolTip>
+                    <TextBlock TextWrapping="Wrap" >
+                           Command: Coordinates. <LineBreak></LineBreak>
+                           Description: This command returns coordinates x and y. <LineBreak></LineBreak>
+                           Example: coordinates = MOKO.Plugin("Clicker", "get", "Coordinates", "arrayint").
+                    </TextBlock>
+                </ToolTip>
+            </TextBox.ToolTip>
+        </TextBox>
+        <TextBox Grid.Column="1" Grid.Row="1" Text="{Binding Y}" Margin="3">
+            <TextBox.ToolTip>
+                <ToolTip>
+                    <TextBlock TextWrapping="Wrap" >
+                           Command: Coordinates. <LineBreak></LineBreak>
+                           Description: This command returns coordinates x and y. <LineBreak></LineBreak>
+                           Example: coordinates = MOKO.Plugin("Clicker", "get", "Coordinates", "arrayint").
+                    </TextBlock>
+                </ToolTip>
+            </TextBox.ToolTip>
+        </TextBox>
+
+        <Button Content="Mouse left click" Command="{Binding MouseLeftClickCommand}" Grid.Column="0" Grid.Row="2" Margin="3">
+            <Button.ToolTip>
+                <ToolTip>
+                    <TextBlock TextWrapping="Wrap" >
+                        Command: MouseLeftClick. <LineBreak></LineBreak>
+                        Description: This command imitates pressing mouse left button. <LineBreak></LineBreak>
+                        Example: MOKO.Plugin("Clicker", "set", "MouseLeftClick = 2000 1000").
+                    </TextBlock>
+                </ToolTip>
+            </Button.ToolTip>
+        </Button>
+        <Button Content="Mouse right click" Command="{Binding MouseRightClickCommand}" Grid.Column="1" Grid.Row="2" Margin="3">
+            <Button.ToolTip>
+                <ToolTip>
+                    <TextBlock TextWrapping="Wrap" >
+                            Command: MouseRightClick. <LineBreak></LineBreak>
+                            Description: This command imitates pressing mouse right button. <LineBreak></LineBreak>
+                            Example: MOKO.Plugin("Clicker", "set", "MouseRightClick = 2000 1000").
+                    </TextBlock>
+                </ToolTip>
+            </Button.ToolTip>
+        </Button>
+        <Button Content="Move mouse cursor" Command="{Binding MouseMoveCommand}" Grid.Column="0" Grid.Row="3" Margin="3">
+            <Button.ToolTip>
+                <ToolTip>
+                    <TextBlock TextWrapping="Wrap" >
+                            Command: MouseMove. <LineBreak></LineBreak>
+                            Description: This command moves mouse cursor to the chosen coordinates. <LineBreak></LineBreak>
+                            Example: MOKO.Plugin("Clicker", "set", "MouseMove = 2000 1000").
+                    </TextBlock>
+                </ToolTip>
+            </Button.ToolTip>
+        </Button>
+        <Button Content="Mouse middle click" Command="{Binding MouseMiddleClickCommand}" Grid.Column="1" Grid.Row="3" Margin="3">
+            <Button.ToolTip>
+                <ToolTip>
+                    <TextBlock TextWrapping="Wrap" >
+                            Command: MouseMiddleClick. <LineBreak></LineBreak>
+                            Description: This command imitates pressing mouse middle button. <LineBreak></LineBreak>
+                            Example: MOKO.Plugin("Clicker", "set", "MouseMiddleClick = 2000 1000").
+                    </TextBlock>
+                </ToolTip>
+            </Button.ToolTip>
+        </Button>
+        <!--<Button Content="Hello click" Command="{Binding GetCoordinatesCommnd}" Grid.Column="0" Grid.Row="4" Margin="3"></Button>-->
+        <Button Content="Screenshot" Command="{Binding ScreenshotCommand}" Grid.Column="0" Grid.Row="4" Margin="3">
+            <Button.ToolTip>
+                <ToolTip>
+                    <TextBlock TextWrapping="Wrap" >
+                            Command: Screenshot. <LineBreak></LineBreak>
+                            Description: This command either makes a screenshot or returns a screenshot in base64 format. <LineBreak></LineBreak>
+                            Example: MOKO.Plugin("Clicker", "set", "Screenshot"). <LineBreak></LineBreak>
+                            Example: screenshot = MOKO.Plugin("Clicker", "get", "Screenshot", "string").
+                    </TextBlock>
+                </ToolTip>
+            </Button.ToolTip>
+        </Button>
+        <Button Content="Minimize window" Click="MinimizeButton_Click" Grid.Column="1" Grid.Row="4" Margin="3">
+            <Button.ToolTip>
+                <ToolTip>
+                    <TextBlock TextWrapping="Wrap" >
+                           Description: Minimize the window.
+                    </TextBlock>
+                </ToolTip>
+            </Button.ToolTip>
+        </Button>
+
+        <TextBlock Text="Path *.png file:" Grid.Column="0" Grid.Row="5" Margin="3" VerticalAlignment="Center"></TextBlock>
+        <TextBox x:Name="PngPathTb" Grid.Column="0" Grid.ColumnSpan="2" Grid.Row="6" Margin="3" Text="{Binding Path}" TextChanged="PngPathTb_TextChanged">
+            <TextBox.ToolTip>
+                <ToolTip>
+                    <TextBlock TextWrapping="Wrap" >
+                           Command: PngPath. <LineBreak></LineBreak>
+                           Description: This command sets received path. <LineBreak></LineBreak>
+                           Example: MOKO.Plugin("Clicker", "set", "PngPath = C:/MOKO SE/Plugins/MOKO Clicker/screenshots/my_path.png").
+                    </TextBlock>
+                </ToolTip>
+            </TextBox.ToolTip>
+        </TextBox>
+        <Button x:Name="GetPngBtn" Content="Get PNG file" Grid.Column="0" Grid.Row="7" Grid.ColumnSpan="2" Margin="3">
+            <Button.ToolTip>
+                <ToolTip>
+                    <TextBlock TextWrapping="Wrap" >
+                            Command: PngFile. <LineBreak></LineBreak>
+                            Description: This command reads and returns png file in base64 format. <LineBreak></LineBreak>
+                            Example: png_file = MOKO.Plugin("Clicker", "get", "PngFile", "string").
+                    </TextBlock>
+                </ToolTip>
+            </Button.ToolTip>
+        </Button>
+    </Grid>
+</Window>

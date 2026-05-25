@@ -1,0 +1,6 @@
+D:\GitHub\MOKO\MOKO_ClickServer\MouseClickNetLib\bin\Release\MouseClickNetLib.dll
+D:\GitHub\MOKO\MOKO_ClickServer\MouseClickNetLib\bin\Release\MouseClickNetLib.pdb
+D:\GitHub\MOKO\MOKO_ClickServer\MouseClickNetLib\obj\Release\MouseClickNetLib.csproj.CoreCompileInputs.cache
+D:\GitHub\MOKO\MOKO_ClickServer\MouseClickNetLib\obj\Release\MouseClickNetLib.dll
+D:\GitHub\MOKO\MOKO_ClickServer\MouseClickNetLib\obj\Release\MouseClickNetLib.pdb
+D:\GitHub\MOKO\MOKO_ClickServer\MouseClickNetLib\obj\Release\MouseClickNetLib.csproj.AssemblyReference.cache

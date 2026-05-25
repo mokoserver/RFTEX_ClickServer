@@ -1,0 +1,97 @@
+D:\MOKO\MouseClickTest\ClickServer\bin\Debug\MOKO.ClickServer.exe
+D:\MOKO\MouseClickTest\ClickServer\bin\Debug\MOKO.ClickServer.pdb
+D:\MOKO\MouseClickTest\ClickServer\obj\Debug\ClickServer.csprojAssemblyReference.cache
+D:\MOKO\MouseClickTest\ClickServer\obj\Debug\MainWindow.g.cs
+D:\MOKO\MouseClickTest\ClickServer\obj\Debug\App.g.cs
+D:\MOKO\MouseClickTest\ClickServer\obj\Debug\MOKO.ClickServer_MarkupCompile.cache
+D:\MOKO\MouseClickTest\ClickServer\obj\Debug\MOKO.ClickServer_MarkupCompile.lref
+D:\MOKO\MouseClickTest\ClickServer\obj\Debug\MainWindow.baml
+D:\MOKO\MouseClickTest\ClickServer\obj\Debug\MOKO.ClickServer.g.resources
+D:\MOKO\MouseClickTest\ClickServer\obj\Debug\MOKO.ClickServer.Properties.Resources.resources
+D:\MOKO\MouseClickTest\ClickServer\obj\Debug\ClickServer.csproj.GenerateResource.cache
+D:\MOKO\MouseClickTest\ClickServer\obj\Debug\ClickServer.csproj.CoreCompileInputs.cache
+D:\MOKO\MouseClickTest\ClickServer\obj\Debug\MOKO.ClickServer.exe
+D:\MOKO\MouseClickTest\ClickServer\obj\Debug\MOKO.ClickServer.pdb
+D:\MOKO\MouseClickTest\ClickServer\obj\Debug\GeneratedInternalTypeHelper.g.cs
+D:\MOKO\MouseClickTest\ClickServer\bin\Debug\MouseClickNetLib.dll
+D:\MOKO\MouseClickTest\ClickServer\bin\Debug\MouseClickNetLib.pdb
+D:\MOKO\MouseClickTest\ClickServer\obj\Debug\ClickServer.csproj.CopyComplete
+D:\MOKO\MouseClickTest\ClickServer\bin\Debug\Newtonsoft.Json.dll
+D:\MOKO\MouseClickTest\ClickServer\bin\Debug\Newtonsoft.Json.xml
+D:\MOKO\MouseClickTest\ClickServer\bin\Debug\MOKO.ClickServer.exe.manifest
+D:\MOKO\MouseClickTest\ClickServer\bin\Debug\MOKO.ClickServer.application
+D:\MOKO\MouseClickTest\ClickServer\obj\Debug\MOKO.ClickServer.exe.manifest
+D:\MOKO\MouseClickTest\ClickServer\obj\Debug\MOKO.ClickServer.application
+d:\GitHub\MOKO\ClickServer\ClickServer\bin\Debug\MOKO.ClickServer.exe.manifest
+d:\GitHub\MOKO\ClickServer\ClickServer\bin\Debug\MOKO.ClickServer.application
+d:\GitHub\MOKO\ClickServer\ClickServer\bin\Debug\MOKO.ClickServer.exe
+d:\GitHub\MOKO\ClickServer\ClickServer\bin\Debug\MOKO.ClickServer.pdb
+d:\GitHub\MOKO\ClickServer\ClickServer\bin\Debug\MouseClickNetLib.dll
+d:\GitHub\MOKO\ClickServer\ClickServer\bin\Debug\Newtonsoft.Json.dll
+d:\GitHub\MOKO\ClickServer\ClickServer\bin\Debug\MouseClickNetLib.pdb
+d:\GitHub\MOKO\ClickServer\ClickServer\bin\Debug\Newtonsoft.Json.xml
+d:\GitHub\MOKO\ClickServer\ClickServer\obj\Debug\ClickServer.csprojAssemblyReference.cache
+d:\GitHub\MOKO\ClickServer\ClickServer\obj\Debug\MainWindow.g.cs
+d:\GitHub\MOKO\ClickServer\ClickServer\obj\Debug\App.g.cs
+d:\GitHub\MOKO\ClickServer\ClickServer\obj\Debug\GeneratedInternalTypeHelper.g.cs
+d:\GitHub\MOKO\ClickServer\ClickServer\obj\Debug\MOKO.ClickServer_MarkupCompile.cache
+d:\GitHub\MOKO\ClickServer\ClickServer\obj\Debug\MOKO.ClickServer_MarkupCompile.lref
+d:\GitHub\MOKO\ClickServer\ClickServer\obj\Debug\MainWindow.baml
+d:\GitHub\MOKO\ClickServer\ClickServer\obj\Debug\MOKO.ClickServer.g.resources
+d:\GitHub\MOKO\ClickServer\ClickServer\obj\Debug\MOKO.ClickServer.Properties.Resources.resources
+d:\GitHub\MOKO\ClickServer\ClickServer\obj\Debug\ClickServer.csproj.GenerateResource.cache
+d:\GitHub\MOKO\ClickServer\ClickServer\obj\Debug\ClickServer.csproj.CoreCompileInputs.cache
+d:\GitHub\MOKO\ClickServer\ClickServer\obj\Debug\MOKO.ClickServer.exe.manifest
+d:\GitHub\MOKO\ClickServer\ClickServer\obj\Debug\MOKO.ClickServer.application
+d:\GitHub\MOKO\ClickServer\ClickServer\obj\Debug\ClickServer.csproj.CopyComplete
+d:\GitHub\MOKO\ClickServer\ClickServer\obj\Debug\MOKO.ClickServer.exe
+d:\GitHub\MOKO\ClickServer\ClickServer\obj\Debug\MOKO.ClickServer.pdb
+E:\MOKO\MOKO_ClickServer-master\MOKO_ClickServer-master\ClickServer\bin\Debug\MOKO.ClickServer.exe.manifest
+E:\MOKO\MOKO_ClickServer-master\MOKO_ClickServer-master\ClickServer\bin\Debug\MOKO.ClickServer.application
+E:\MOKO\MOKO_ClickServer-master\MOKO_ClickServer-master\ClickServer\bin\Debug\MOKO.ClickServer.exe
+E:\MOKO\MOKO_ClickServer-master\MOKO_ClickServer-master\ClickServer\bin\Debug\MOKO.ClickServer.pdb
+E:\MOKO\MOKO_ClickServer-master\MOKO_ClickServer-master\ClickServer\bin\Debug\MouseClickNetLib.dll
+E:\MOKO\MOKO_ClickServer-master\MOKO_ClickServer-master\ClickServer\bin\Debug\Newtonsoft.Json.dll
+E:\MOKO\MOKO_ClickServer-master\MOKO_ClickServer-master\ClickServer\bin\Debug\MouseClickNetLib.pdb
+E:\MOKO\MOKO_ClickServer-master\MOKO_ClickServer-master\ClickServer\bin\Debug\Newtonsoft.Json.xml
+E:\MOKO\MOKO_ClickServer-master\MOKO_ClickServer-master\ClickServer\obj\Debug\ClickServer.csproj.AssemblyReference.cache
+E:\MOKO\MOKO_ClickServer-master\MOKO_ClickServer-master\ClickServer\obj\Debug\MainWindow.g.cs
+E:\MOKO\MOKO_ClickServer-master\MOKO_ClickServer-master\ClickServer\obj\Debug\App.g.cs
+E:\MOKO\MOKO_ClickServer-master\MOKO_ClickServer-master\ClickServer\obj\Debug\MOKO.ClickServer_MarkupCompile.cache
+E:\MOKO\MOKO_ClickServer-master\MOKO_ClickServer-master\ClickServer\obj\Debug\MOKO.ClickServer_MarkupCompile.lref
+E:\MOKO\MOKO_ClickServer-master\MOKO_ClickServer-master\ClickServer\obj\Debug\MainWindow.baml
+E:\MOKO\MOKO_ClickServer-master\MOKO_ClickServer-master\ClickServer\obj\Debug\MOKO.ClickServer.g.resources
+E:\MOKO\MOKO_ClickServer-master\MOKO_ClickServer-master\ClickServer\obj\Debug\MOKO.ClickServer.Properties.Resources.resources
+E:\MOKO\MOKO_ClickServer-master\MOKO_ClickServer-master\ClickServer\obj\Debug\ClickServer.csproj.GenerateResource.cache
+E:\MOKO\MOKO_ClickServer-master\MOKO_ClickServer-master\ClickServer\obj\Debug\ClickServer.csproj.CoreCompileInputs.cache
+E:\MOKO\MOKO_ClickServer-master\MOKO_ClickServer-master\ClickServer\obj\Debug\MOKO.ClickServer.exe.manifest
+E:\MOKO\MOKO_ClickServer-master\MOKO_ClickServer-master\ClickServer\obj\Debug\MOKO.ClickServer.application
+E:\MOKO\MOKO_ClickServer-master\MOKO_ClickServer-master\ClickServer\obj\Debug\ClickServer.csproj.CopyComplete
+E:\MOKO\MOKO_ClickServer-master\MOKO_ClickServer-master\ClickServer\obj\Debug\MOKO.ClickServer.exe
+E:\MOKO\MOKO_ClickServer-master\MOKO_ClickServer-master\ClickServer\obj\Debug\MOKO.ClickServer.pdb
+E:\MOKO\MOKO_ClickServer-master\MOKO_ClickServer-master\ClickServer\obj\Debug\GeneratedInternalTypeHelper.g.cs
+D:\GitHub\MOKO\MOKO_ClickServer\ClickServer\obj\Debug\ClickServer.csproj.AssemblyReference.cache
+D:\GitHub\MOKO\MOKO_ClickServer\ClickServer\obj\Debug\MainWindow.g.cs
+D:\GitHub\MOKO\MOKO_ClickServer\ClickServer\obj\Debug\App.g.cs
+D:\GitHub\MOKO\MOKO_ClickServer\ClickServer\obj\Debug\GeneratedInternalTypeHelper.g.cs
+D:\GitHub\MOKO\MOKO_ClickServer\ClickServer\obj\Debug\MainWindow.baml
+D:\GitHub\MOKO\MOKO_ClickServer\ClickServer\obj\Debug\MOKO.ClickServer.Properties.Resources.resources
+D:\GitHub\MOKO\MOKO_ClickServer\ClickServer\obj\Debug\ClickServer.csproj.GenerateResource.cache
+D:\GitHub\MOKO\MOKO_ClickServer\ClickServer\obj\Debug\ClickServer.csproj.CoreCompileInputs.cache
+D:\GitHub\MOKO\MOKO_ClickServer\ClickServer\bin\Debug\MouseClickNetLib.dll
+D:\GitHub\MOKO\MOKO_ClickServer\ClickServer\bin\Debug\Newtonsoft.Json.dll
+D:\GitHub\MOKO\MOKO_ClickServer\ClickServer\bin\Debug\MouseClickNetLib.pdb
+D:\GitHub\MOKO\MOKO_ClickServer\ClickServer\bin\Debug\Newtonsoft.Json.xml
+D:\GitHub\MOKO\MOKO_ClickServer\ClickServer\bin\Debug\MOKO Clicker.exe.manifest
+D:\GitHub\MOKO\MOKO_ClickServer\ClickServer\bin\Debug\MOKO Clicker.application
+D:\GitHub\MOKO\MOKO_ClickServer\ClickServer\bin\Debug\MOKO Clicker.exe
+D:\GitHub\MOKO\MOKO_ClickServer\ClickServer\bin\Debug\MOKO Clicker.pdb
+D:\GitHub\MOKO\MOKO_ClickServer\ClickServer\obj\Debug\MOKO Clicker_MarkupCompile.cache
+D:\GitHub\MOKO\MOKO_ClickServer\ClickServer\obj\Debug\MOKO Clicker_MarkupCompile.lref
+D:\GitHub\MOKO\MOKO_ClickServer\ClickServer\obj\Debug\MOKO Clicker.g.resources
+D:\GitHub\MOKO\MOKO_ClickServer\ClickServer\obj\Debug\MOKO Clicker.exe.manifest
+D:\GitHub\MOKO\MOKO_ClickServer\ClickServer\obj\Debug\MOKO Clicker.application
+D:\GitHub\MOKO\MOKO_ClickServer\ClickServer\obj\Debug\MOKO Clicker.exe
+D:\GitHub\MOKO\MOKO_ClickServer\ClickServer\obj\Debug\MOKO Clicker.pdb
+D:\GitHub\MOKO\MOKO_ClickServer\ClickServer\bin\Debug\MOKO Clicker.exe.config
+D:\GitHub\MOKO\MOKO_ClickServer\ClickServer\obj\Debug\ClickSer.29B9E6E9.Up2Date
